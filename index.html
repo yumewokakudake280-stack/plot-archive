@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f2f7">
+<title>PLOT ARCHIVE — Zeta Plot Workspace</title>
+<style>
+:root{--bg:#f5f2f7;--panel:#fff;--ink:#302b36;--muted:#817987;--line:#e9e3ed;--accent:#79658f;--accent2:#eee8f4;--rose:#b78391;--shadow:0 10px 35px rgba(55,40,70,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1180px;margin:auto;padding:22px 22px 90px}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}.brand{font-family:Georgia,serif;letter-spacing:.12em;font-size:22px;font-weight:700}.brand small{display:block;font:10px sans-serif;letter-spacing:.18em;color:var(--muted);margin-top:4px}.top-actions{display:flex;gap:8px}.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px}.btn.primary{background:var(--accent);color:white;border-color:var(--accent)}.btn.small{padding:7px 10px;font-size:13px}.hero{background:linear-gradient(120deg,#eae3f0,#f6e9ed);border-radius:22px;padding:26px;margin-bottom:22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.hero h1{font-size:clamp(23px,4vw,34px);margin:0 0 7px}.hero p{color:#6f6477;margin:0;font-size:14px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:24px 0 13px}.section-head h2{font-size:17px;margin:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat,.card,.editor-panel{background:var(--panel);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.stat{padding:16px}.stat span{font-size:12px;color:var(--muted)}.stat strong{display:block;font-size:27px;margin-top:4px}.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}.field{border:1px solid var(--line);border-radius:11px;padding:10px 12px;background:#fff;color:var(--ink);min-width:0}.toolbar input{flex:1;min-width:180px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.table-wrap{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:15px}.plot-table{width:100%;border-collapse:collapse;min-width:720px;font-size:13px}.plot-table th,.plot-table td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.plot-table th{background:#faf8fc;color:var(--muted);font-weight:600;white-space:nowrap}.plot-table tr:last-child td{border-bottom:0}.plot-table tbody tr:hover{background:#fcfaff}.plot-table .title-cell{font-weight:650;color:var(--ink);cursor:pointer}.plot-table .check-cell{width:38px}.top-actions{flex-wrap:wrap}.archive-head{display:flex;align-items:center;gap:10px;margin:22px 0 13px}.archive-head h2{font-size:17px;margin:0;flex:1}.merge-bar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:0 0 12px}.merge-bar .muted{margin-right:auto}.card{padding:16px;cursor:pointer;transition:.15s}.card:hover{transform:translateY(-2px);border-color:#cbbbd8}.cover{height:105px;border-radius:11px;background:linear-gradient(135deg,#e9e1ef,#f4e6e9);margin-bottom:12px;display:flex;align-items:center;justify-content:center;color:#8a7a94;overflow:hidden}.cover img{width:100%;height:100%;object-fit:cover}.card h3{font-size:16px;margin:0 0 7px}.muted{color:var(--muted);font-size:12px}.pill{display:inline-block;background:var(--accent2);color:#68547e;border-radius:20px;padding:4px 9px;font-size:11px}.empty{padding:35px;text-align:center;color:var(--muted);border:1px dashed #d8cedf;border-radius:16px;background:#fff}.hidden{display:none!important}.editor-head{display:flex;align-items:center;gap:10px;margin-bottom:17px}.editor-head h2{font-size:20px;margin:0;flex:1}.editor-grid{display:grid;grid-template-columns:240px 1fr;gap:16px}.nav-panel{padding:12px;height:max-content;position:sticky;top:12px}.nav-item{display:block;width:100%;text-align:left;padding:10px 11px;border:0;background:transparent;border-radius:9px;color:var(--ink);font-size:13px;margin:2px 0}.nav-item.active,.nav-item:hover{background:var(--accent2);color:#5e4774}.editor-panel{padding:20px;min-height:400px}.editor-panel h3{margin:0 0 5px;font-size:18px}.editor-panel .hint{font-size:12px;color:var(--muted);margin:0 0 18px}.label{font-size:12px;font-weight:650;display:block;margin:13px 0 6px}.input,.textarea,.select{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink)}.textarea{min-height:145px;resize:vertical;line-height:1.65}.row{display:flex;gap:9px;align-items:center}.row>*{flex:1}.item-list{display:grid;gap:10px}.subcard{border:1px solid var(--line);border-radius:13px;padding:13px;background:#fff}.subcard-top{display:flex;align-items:center;gap:8px;margin-bottom:9px}.subcard-top input{flex:1;font-weight:650}.subcard textarea{min-height:110px}.subcard-actions{display:flex;justify-content:flex-end;gap:7px;margin-top:8px}.add{border:1px dashed #cbbdd5;background:#faf8fc;color:#715d84;border-radius:11px;padding:11px;width:100%;margin-top:10px}.image-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}.image-card{border:1px solid var(--line);border-radius:12px;padding:9px}.image-card img{width:100%;height:130px;object-fit:cover;border-radius:8px;background:#f1edf3}.image-card input{width:100%;margin-top:7px}.image-card button{margin-top:7px}.status-line{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.footer-note{font-size:11px;color:var(--muted);margin-top:22px;line-height:1.6}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#342c3b;color:#fff;padding:10px 16px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}.backdrop{position:fixed;inset:0;background:#211a2b55;display:flex;align-items:center;justify-content:center;padding:18px;z-index:5}.modal{background:#fff;border-radius:18px;padding:22px;max-width:440px;width:100%;box-shadow:var(--shadow)}.modal h3{margin-top:0}
+@media(max-width:760px){.app{padding:16px 13px 80px}.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr 1fr}.editor-grid{grid-template-columns:1fr}.nav-panel{position:static;display:flex;overflow:auto;gap:4px}.nav-item{white-space:nowrap;width:auto}.editor-panel{padding:15px}.hero{padding:20px;align-items:flex-start;flex-direction:column}}
+@media(max-width:440px){.cards{grid-template-columns:1fr}.top{align-items:flex-start}.brand{font-size:19px}.top-actions .btn{padding:8px 9px;font-size:12px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand">PLOT ARCHIVE<small>ZETA PLOT WORKSPACE</small></div>
+ <div class="top-actions"><button class="btn small" id="archiveBtn">Archive</button><button class="btn small" id="homeBtn">ホーム</button><button class="btn small" id="newBtn">＋ 新規プロット</button></div>
+</header>
+<main id="homeView">
+ <section class="hero"><div><h1>アイデアを、形に。</h1><p>思いついた断片から、完成したプロットまで。</p></div><button class="btn primary" id="heroNew">＋ プロットを作成</button></section>
+ <section class="stats">
+  <div class="stat"><span>すべて</span><strong id="countAll">0</strong></div>
+  <div class="stat"><span>アイデア段階</span><strong id="countIdea">0</strong></div>
+  <div class="stat"><span>制作中</span><strong id="countWork">0</strong></div>
+  <div class="stat"><span>完成</span><strong id="countDone">0</strong></div>
+ </section>
+ <div class="section-head"><h2>マイプロット</h2><span class="muted">端末内に保存</span></div>
+ <div class="toolbar"><input class="field" id="search" placeholder="タイトル・キーワードで検索"><select class="field" id="filter"><option value="">すべての状態</option><option>アイデア段階</option><option>制作中</option><option>完成</option><option>保留</option></select><select class="field" id="sort"><option value="updated">更新順</option><option value="title">タイトル順</option><option value="created">作成順</option></select></div>
+ <div class="merge-bar"><span class="muted" id="selectedCount">統合するプロットをチェックしてね</span><button class="btn primary small" id="mergeBtn" disabled>選択したプロットを統合</button></div><div class="table-wrap" id="plotTableWrap"><table class="plot-table"><thead><tr><th class="check-cell">統合</th><th>タイトル</th><th>世界観・テーマ</th><th>キャラクター</th><th>状態</th><th>更新</th></tr></thead><tbody id="plotRows"></tbody></table></div>
+ <p class="footer-note">このツールは現在のブラウザ内（IndexedDB）にデータを保存します。ブラウザのデータ消去・端末故障などに備え、必要な文章や画像は別途コピー・保存してください。</p>
+</main>
+<main id="archiveView" class="hidden"><div class="archive-head"><button class="btn small" id="archiveBack">← 一覧へ</button><h2>Archive</h2><span class="muted">統合元プロットの保管庫</span></div><div class="table-wrap"><table class="plot-table"><thead><tr><th>タイトル</th><th>統合先</th><th>統合日</th><th>操作</th></tr></thead><tbody id="archiveRows"></tbody></table></div><p class="footer-note">統合元のプロットはここに保管されます。「統合を戻す」で直前の統合を取り消せます。</p></main>
+<main id="editorView" class="hidden">
+ <div class="editor-head"><button class="btn small" id="backBtn">← 一覧</button><h2 id="editorTitle">新規プロット</h2><button class="btn small" id="deleteBtn">削除</button></div>
+ <div class="status-line" style="margin:0 0 14px"><label class="muted" for="status">ステータス</label><select class="field" id="status" style="max-width:180px"><option>アイデア段階</option><option>制作中</option><option>完成</option><option>保留</option></select><span class="muted" id="savedAt"></span></div>
+ <div class="editor-grid">
+  <nav class="card nav-panel" id="sectionNav"></nav>
+  <section class="editor-panel" id="sectionContent"></section>
+ </div>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="backdrop hidden" id="confirmModal"><div class="modal"><h3>プロットを削除しますか？</h3><p class="muted">このプロットと登録した画像・文章がこのブラウザから削除されます。</p><div class="row"><button class="btn" id="cancelDelete">キャンセル</button><button class="btn primary" id="confirmDelete">削除する</button></div></div></div>
+<script>
+const DB_NAME='plot_archive_db', STORE='plots';
+let db, plots=[], current=null, activeSection='basic', saveTimer=null;let selectedPlots=new Set();
+const sections=[
+ ['basic','タイトル・世界観','book-open'],
+ ['characters','キャラクター設定','users'],
+ ['charImages','キャラクター画像','images'],
+ ['dialogues','状況例（会話例）','messages'],
+ ['episodes','エピソード（イントロダクション）','file'],
+ ['intro','紹介文','align'],
+ ['cover','カバー画像','image'],
+ ['memos','その他・自由メモ','note']
+];
+const $=id=>document.getElementById(id);
+function openDB(){return new Promise((resolve,reject)=>{const req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=()=>req.result.createObjectStore(STORE,{keyPath:'id'});req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+function tx(mode='readonly'){return db.transaction(STORE,mode).objectStore(STORE)}
+function allPlots(){return new Promise((resolve,reject)=>{const r=tx().getAll();r.onsuccess=()=>resolve(r.result||[]);r.onerror=()=>reject(r.error)})}
+function putPlot(p){return new Promise((resolve,reject)=>{const r=tx('readwrite').put(p);r.onsuccess=resolve;r.onerror=()=>reject(r.error)})}
+function deletePlot(id){return new Promise((resolve,reject)=>{const r=tx('readwrite').delete(id);r.onsuccess=resolve;r.onerror=()=>reject(r.error)})}
+function uid(){return crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random()}
+function blankPlot(){let now=Date.now();return{id:uid(),title:'',status:'アイデア段階',world:'',characters:[],dialogues:[],episodes:[],description:'',cover:null,memos:[],created:now,updated:now}}
+function toast(s){$('toast').textContent=s;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),1800)}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fmt(t){return new Date(t).toLocaleString('ja-JP',{month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'})}
+function showHome(){ $('homeView').classList.remove('hidden');$('archiveView').classList.add('hidden');$('editorView').classList.add('hidden');current=null;renderHome()}
+function showArchive(){ $('homeView').classList.add('hidden');$('editorView').classList.add('hidden');$('archiveView').classList.remove('hidden');renderArchive()}
+function showEditor(p){current=p;activeSection='basic';$('homeView').classList.add('hidden');$('editorView').classList.remove('hidden');$('status').value=p.status;renderEditor()}
+function renderHome(){
+ const active=plots.filter(p=>!p.archived);$('countAll').textContent=active.length;$('countIdea').textContent=active.filter(p=>p.status==='アイデア段階').length;$('countWork').textContent=active.filter(p=>p.status==='制作中').length;$('countDone').textContent=active.filter(p=>p.status==='完成').length;
+ let q=$('search').value.toLowerCase(), f=$('filter').value, sort=$('sort').value;
+ let list=active.filter(p=>(!f||p.status===f)&&(!q||JSON.stringify(p).toLowerCase().includes(q)));
+ list.sort((a,b)=>sort==='title'?(a.title||'').localeCompare(b.title||'','ja'):sort==='created'?b.created-a.created:b.updated-a.updated);
+ $('plotRows').innerHTML=list.length?list.map(p=>`<tr><td class="check-cell"><input type="checkbox" data-select="${p.id}" ${selectedPlots.has(p.id)?'checked':''}></td><td class="title-cell" data-open="${p.id}">${esc(p.title||'タイトル未設定')}</td><td>${esc((p.world||'').slice(0,90)||'—')}</td><td>${esc((p.characters||[]).map(x=>x.name).filter(Boolean).join('、')||'—')}</td><td><span class="pill">${esc(p.status)}</span></td><td class="muted">${fmt(p.updated)}</td></tr>`).join(''):'<tr><td colspan="6"><div class="empty">まだプロットがありません。思いついたアイデアから登録してみましょう。</div></td></tr>';
+ document.querySelectorAll('[data-open]').forEach(el=>el.onclick=()=>{let p=plots.find(x=>x.id===el.dataset.open);showEditor(structuredClone(p))});
+ document.querySelectorAll('[data-select]').forEach(el=>el.onchange=()=>{el.checked?selectedPlots.add(el.dataset.select):selectedPlots.delete(el.dataset.select);updateMergeBar()});updateMergeBar();
+}
+function updateMergeBar(){let n=selectedPlots.size;$('selectedCount').textContent=n<2?'統合するプロットを2つ以上チェックしてね':`${n}件選択中。親プロットを選んで統合できます`;$('mergeBtn').disabled=n<2}
+function renderArchive(){let archived=plots.filter(p=>p.archived);$('archiveRows').innerHTML=archived.length?archived.sort((a,b)=>(b.archivedAt||0)-(a.archivedAt||0)).map(p=>{let parent=plots.find(x=>x.id===p.mergedInto);return `<tr><td>${esc(p.title||'タイトル未設定')}</td><td>${esc(parent?.title||'親プロットが見つかりません')}</td><td class="muted">${p.archivedAt?fmt(p.archivedAt):'—'}</td><td><button class="btn small" data-undo="${p.id}">この統合を戻す</button></td></tr>`}).join(''):'<tr><td colspan="4"><div class="empty">Archiveはまだ空です。</div></td></tr>';document.querySelectorAll('[data-undo]').forEach(b=>b.onclick=()=>undoMerge(b.dataset.undo));}
+async function mergeSelected(){let chosen=plots.filter(p=>selectedPlots.has(p.id)&&!p.archived);if(chosen.length<2)return;let parentId=prompt('親プロットにする番号を入力してください\n'+chosen.map((p,i)=>`${i+1}: ${p.title||'タイトル未設定'}`).join('\n'));let n=Number(parentId);if(!Number.isInteger(n)||n<1||n>chosen.length){toast('番号が正しくありません');return}let parent=chosen[n-1],sources=chosen.filter(p=>p.id!==parent.id);if(!confirm(`「${parent.title||'タイトル未設定'}」を親プロットにして、${sources.length}件を統合します。よろしいですか？\n統合元はArchiveに保管され、あとから戻せます。`))return;
+ let before=JSON.parse(JSON.stringify(parent));let group=uid(),now=Date.now();
+ for(let src of sources){if(src.world)parent.world=(parent.world?parent.world+'\n\n':'')+`【${src.title||'統合元'}の世界観】\n`+src.world;parent.characters.push(...(src.characters||[]).map(x=>({...x})));parent.dialogues.push(...(src.dialogues||[]).map(x=>({...x})));parent.episodes.push(...(src.episodes||[]).map(x=>({...x})));parent.memos.push(...(src.memos||[]).map(x=>({...x})));if(src.description)parent.memos.push({title:`紹介文（${src.title||'統合元'}）`,body:src.description});}
+ parent.mergeHistory=parent.mergeHistory||[];parent.mergeHistory.push({group,before,sourceIds:sources.map(x=>x.id),at:now});parent.updated=now;await putPlot(parent);
+ for(let src of sources){src.archived=true;src.mergedInto=parent.id;src.mergeGroup=group;src.archivedAt=now;await putPlot(src)}
+ selectedPlots.clear();plots=await allPlots();renderHome();toast('統合しました。Archiveから戻せます');
+}
+async function undoMerge(sourceId){let src=plots.find(p=>p.id===sourceId);if(!src||!src.mergeGroup)return;let parent=plots.find(p=>p.id===src.mergedInto);if(!parent)return;let hist=parent.mergeHistory||[],entry=hist.find(x=>x.group===src.mergeGroup);if(!entry){toast('統合履歴が見つかりません');return}if(hist[hist.length-1]?.group!==entry.group){toast('先に新しい統合を戻してください');return}if(!confirm('この統合を取り消します。親プロットは統合直前の状態に戻り、統合元は通常一覧に復元されます。よろしいですか？'))return;
+ Object.assign(parent,entry.before);parent.mergeHistory=hist.filter(x=>x.group!==entry.group);parent.updated=Date.now();await putPlot(parent);for(let id of entry.sourceIds){let item=plots.find(p=>p.id===id);if(item){delete item.archived;delete item.mergedInto;delete item.mergeGroup;delete item.archivedAt;await putPlot(item)}}plots=await allPlots();renderArchive();toast('統合を戻しました');
+}
+function renderEditor(){
+ $('editorTitle').textContent=current.title||'新規プロット';$('status').value=current.status;$('savedAt').textContent='更新 '+fmt(current.updated);
+ $('sectionNav').innerHTML=sections.map(([id,n])=>`<button class="nav-item ${activeSection===id?'active':''}" data-section="${id}">${n}</button>`).join('');
+ document.querySelectorAll('[data-section]').forEach(b=>b.onclick=()=>{activeSection=b.dataset.section;renderEditor()});
+ let c=$('sectionContent');
+ if(activeSection==='basic') c.innerHTML=`<h3>タイトル・世界観</h3><p class="hint">タイトルと世界観の説明を管理します。</p><label class="label">タイトル</label><input class="input" id="titleField" placeholder="仮タイトルでもOK" value="${esc(current.title)}"><label class="label">世界観説明</label><textarea class="textarea" id="worldField" placeholder="舞台・時代・社会背景・世界のルールなど">${esc(current.world)}</textarea>`;
+ if(activeSection==='characters') c.innerHTML=`<h3>キャラクター設定</h3><p class="hint">キャラクターを一人ずつ個別に追加・編集できます。</p><div class="item-list">${current.characters.map((x,i)=>`<div class="subcard"><div class="subcard-top"><input class="input" data-char-name="${i}" placeholder="キャラクター名" value="${esc(x.name)}"><button class="btn small" data-remove-char="${i}">削除</button></div><label class="label">プロフィール・設定</label><textarea class="textarea" data-char-body="${i}" placeholder="年齢、性格、容姿、背景、主人公との関係など">${esc(x.body)}</textarea></div>`).join('')}</div><button class="add" id="addChar">＋ キャラクターを追加</button>`;
+ if(activeSection==='charImages') c.innerHTML=`<h3>キャラクター画像</h3><p class="hint">画像をキャラクターに紐付けて保存します。画像ファイルはこのブラウザ内に保存されます。</p><div class="image-grid">${current.characters.map((x,i)=>`<div class="image-card"><div class="muted">${esc(x.name||'キャラクター '+(i+1))}</div>${x.image?`<img src="${x.image}">`:`<div class="cover">画像なし</div>`}<input type="file" accept="image/*" data-char-image="${i}"><button class="btn small" data-clear-char-image="${i}">画像を外す</button></div>`).join('')||'<div class="empty">先にキャラクター設定を登録してください。</div>'}</div>`;
+ if(activeSection==='dialogues') c.innerHTML=multiEditor('状況例（会話例）','キャラクターの口調・距離感・会話の雰囲気が分かる例を複数保存できます。',current.dialogues,'会話例のタイトル','会話文・セリフなど','dialogues');
+ if(activeSection==='episodes') c.innerHTML=multiEditor('エピソード（イントロダクション）','物語の導入文をパターンごとに複数保存できます。',current.episodes,'導入パターン名','イントロダクション本文','episodes');
+ if(activeSection==='intro') c.innerHTML=`<h3>紹介文</h3><p class="hint">ユーザー向けのあらすじ・作品紹介文。</p><textarea class="textarea" id="descriptionField" placeholder="作品の紹介文を入力">${esc(current.description)}</textarea>`;
+ if(activeSection==='cover') c.innerHTML=`<h3>カバー画像</h3><p class="hint">プロット一覧に表示するメインビジュアルです。</p>${current.cover?`<img src="${current.cover}" style="width:100%;max-height:340px;object-fit:contain;border-radius:12px;background:#f5f2f7">`:'<div class="empty">カバー画像は未登録です</div>'}<label class="label">画像を選択</label><input class="input" type="file" id="coverInput" accept="image/*"><button class="btn small" id="clearCover" style="margin-top:10px">画像を外す</button>`;
+ if(activeSection==='memos') c.innerHTML=multiEditor('その他・自由メモ','分類しにくい設定、思いつき、保留事項などを自由にストックできます。',current.memos,'メモのタイトル','自由にメモしてください','memos');
+ bindEditorFields();
+}
+function multiEditor(title,hint,arr,ph1,ph2,key){return `<h3>${title}</h3><p class="hint">${hint}</p><div class="item-list">${arr.map((x,i)=>`<div class="subcard"><div class="subcard-top"><input class="input" data-multi-title="${key}:${i}" placeholder="${ph1}" value="${esc(x.title)}"><button class="btn small" data-remove-multi="${key}:${i}">削除</button></div><textarea class="textarea" data-multi-body="${key}:${i}" placeholder="${ph2}">${esc(x.body)}</textarea></div>`).join('')}</div><button class="add" id="addMulti">＋ 追加</button>`}
+function scheduleSave(){if(!current)return;clearTimeout(saveTimer);saveTimer=setTimeout(async()=>{current.updated=Date.now();await putPlot(current);plots=await allPlots();$('savedAt').textContent='保存済み '+fmt(current.updated);$('editorTitle').textContent=current.title||'新規プロット';},350)}
+function bindEditorFields(){
+ const bind=(id,key)=>{let el=$(id);if(el)el.oninput=()=>{current[key]=el.value;scheduleSave()}};
+ bind('titleField','title');bind('worldField','world');bind('descriptionField','description');
+ document.querySelectorAll('[data-char-name]').forEach(el=>el.oninput=()=>{current.characters[+el.dataset.charName].name=el.value;scheduleSave()});
+ document.querySelectorAll('[data-char-body]').forEach(el=>el.oninput=()=>{current.characters[+el.dataset.charBody].body=el.value;scheduleSave()});
+ document.querySelectorAll('[data-remove-char]').forEach(el=>el.onclick=()=>{if(confirm('このキャラクターを削除しますか？')){current.characters.splice(+el.dataset.removeChar,1);scheduleSave();renderEditor()}});
+ let add=$('addChar');if(add)add.onclick=()=>{current.characters.push({name:'',body:'',image:null});scheduleSave();renderEditor()};
+ document.querySelectorAll('[data-multi-title]').forEach(el=>el.oninput=()=>{let [k,i]=el.dataset.multiTitle.split(':');current[k][+i].title=el.value;scheduleSave()});
+ document.querySelectorAll('[data-multi-body]').forEach(el=>el.oninput=()=>{let [k,i]=el.dataset.multiBody.split(':');current[k][+i].body=el.value;scheduleSave()});
+ document.querySelectorAll('[data-remove-multi]').forEach(el=>el.onclick=()=>{let [k,i]=el.dataset.removeMulti.split(':');if(confirm('この項目を削除しますか？')){current[k].splice(+i,1);scheduleSave();renderEditor()}});
+ let am=$('addMulti');if(am)am.onclick=()=>{let k=activeSection;current[k].push({title:'',body:''});scheduleSave();renderEditor()};
+ document.querySelectorAll('[data-char-image]').forEach(el=>el.onchange=async()=>{let file=el.files[0];if(file){current.characters[+el.dataset.charImage].image=await readImage(file);scheduleSave();renderEditor()}});
+ document.querySelectorAll('[data-clear-char-image]').forEach(el=>el.onclick=()=>{current.characters[+el.dataset.clearCharImage].image=null;scheduleSave();renderEditor()});
+ let ci=$('coverInput');if(ci)ci.onchange=async()=>{if(ci.files[0]){current.cover=await readImage(ci.files[0]);scheduleSave();renderEditor()}};
+ let cc=$('clearCover');if(cc)cc.onclick=()=>{current.cover=null;scheduleSave();renderEditor()};
+}
+function readImage(file){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
+async function createPlot(){let p=blankPlot();await putPlot(p);plots=await allPlots();showEditor(p)}
+$('newBtn').onclick=$('heroNew').onclick=createPlot;$('archiveBtn').onclick=showArchive;$('archiveBack').onclick=showHome;$('mergeBtn').onclick=mergeSelected;$('homeBtn').onclick=showHome;$('backBtn').onclick=async()=>{await flushSave();showHome()};
+$('status').onchange=()=>{current.status=$('status').value;scheduleSave()};
+$('deleteBtn').onclick=()=>$('confirmModal').classList.remove('hidden');$('cancelDelete').onclick=()=>$('confirmModal').classList.add('hidden');
+$('confirmDelete').onclick=async()=>{await deletePlot(current.id);$('confirmModal').classList.add('hidden');plots=await allPlots();showHome();toast('削除しました')};
+$('search').oninput=renderHome;$('filter').onchange=renderHome;$('sort').onchange=renderHome;
+async function flushSave(){if(saveTimer){clearTimeout(saveTimer);current.updated=Date.now();await putPlot(current);plots=await allPlots();saveTimer=null}}
+(async()=>{try{db=await openDB();plots=await allPlots();renderHome()}catch(e){alert('このブラウザではローカル保存を利用できません。別のブラウザで開いてください。')}})();
+</script>
+</body>
+</html>
